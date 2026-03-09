@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Model weights
+*.pt
+*.bin
+*.safetensors
+models/
+
+# Environment
+.env
+venv/
+.venv/
+
+# Experiment tracking
+wandb/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
